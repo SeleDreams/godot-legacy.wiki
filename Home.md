@@ -1,4 +1,4 @@
-<p align="center"><img src="https://web.archive.org/web/20150412213405im_/https://camo.githubusercontent.com/6a1ab29dd0a3b79cbe08e3ef1fb1b3b4c42daa05/687474703a2f2f7777772e676f646f74656e67696e652e6f72672f77702f77702d636f6e74656e742f75706c6f6164732f323031342f30312f676f646f745f6c6f676f5f363370785f616c746f2d30322d3032312e706e67"/></p>
+![687474703a2f2f7777772e676f646f74656e67696e652e6f72672f77702f77702d636f6e74656e742f75706c6f6164732f323031342f30312f676f646f745f6c6f676f5f363370785f616c746f2d30322d3032312e706e67](https://github.com/user-attachments/assets/f0b63acf-1907-4925-90c1-79f3f4d3cfba)
 # Introduction
 
 Welcome to the Godot Engine documentation center. The aim of these pages is to provide centralized access to all documentation-related materials.
